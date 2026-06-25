@@ -1,0 +1,159 @@
+h1{font-size: 75px;
+font-weight: 800;
+color: brown;
+text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.6);}
+
+h2{text-align: center;
+text-decoration: underline;
+text-transform: uppercase;
+font-style: italic;}
+
+body{
+    font-family: "Space Grotesk", sans-serif;
+}
+
+.main{
+    display: list-item;
+    width: 350px;
+    background-color: burlywood;
+    margin: 20px auto;
+    list-style-position: inside;
+    list-style-type: square;
+    border-radius: 12px;
+    gap: 20px;
+    place-items: center;
+    justify-content: center;
+    align-items: center;
+}
+
+a:focus {
+    outline: 4px solid red;
+    outline-style: solid;
+    outline-offset: 8px;
+}
+
+.contenedor-cajas {
+    display: flex;
+    gap: 20px;
+    place-items: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.caja-crosshair {
+    background-color: rgb(70, 70, 195);
+    cursor: crosshair;
+    width: 200px;
+    height: 200px;
+    box-shadow: inset 0 0 10px black;
+}
+
+.caja-progress {
+    background-color: rgb(102, 102, 121);
+    cursor: progress;
+    width: 200px;
+    height: 200px;
+    box-shadow: 5px 5px 15px gray;
+}
+
+.contenedor-volcanes,
+.contenedor-cerros,
+.contenedor-lagunas{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    width: 100%;
+    margin: 20px auto;
+    list-style-position: inside;
+    list-style-type: square;
+    border-radius: 12px;
+}
+
+.volcanes,
+.cerros,
+.lagunas{
+    width: 300px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    filter: blur(4px);
+    filter: grayscale(50%);
+}
+
+.volcanes{
+    background-color: rgb(90, 54, 24);
+    padding: 10px;
+}
+
+.cerros{
+    background-color: dimgrey;
+    padding: 10px;
+}
+
+.lagunas{
+    background-color: aqua;
+    padding: 10px;
+}
+
+.contenedor-cerros{
+    background-color: rgb(117, 101, 79);
+}
+.contenedor-lagunas{
+    background-color: rgb(75, 144, 254);
+}
+.contenedor-volcanes{
+    background-color: darkgrey;
+}
+
+.texto{
+    column-count: 3;
+    column-width: 200px;
+    column-gap: 50px;
+    column-rule-width: 5px;
+    column-rule-style: solid;
+    column-rule-color: black;
+}
+
+
+.contenedor-tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.tarjeta {
+    flex-basis: 200px;
+    flex-grow: 1;
+    border: 2px solid brown;
+    border-radius: 10px;
+    padding: 16px;
+    background-color: rgb(255, 245, 235);
+    max-width: 300px;
+}
+
+.tarjeta h3 {
+    color: brown;
+    margin-top: 0;
+}
+
+#footer{
+    text-align: center;
+    width: 100%;
+    background-color: rgb(255, 88, 88);
+    margin: 20px auto;
+    list-style-position: inside;
+    list-style-type: square;
+    border-radius: 12px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
